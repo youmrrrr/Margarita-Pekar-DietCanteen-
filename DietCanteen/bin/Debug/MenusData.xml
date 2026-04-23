@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DailyMenus>
+  <DailyMenu date="2026-04-06" notes="">
+    <Dish name="Гречка с курицей" />
+    <Dish name="Запеченная семга" />
+    <Dish name="Куриные котлеты" />
+    <Dish name="Салат Цезарь" />
+    <Dish name="Суп куриный с лапшой" />
+  </DailyMenu>
+  <DailyMenu date="2026-04-07" notes="">
+    <Dish name="Гречка с курицей" />
+    <Dish name="Картофельное пюре с котлетой" />
+    <Dish name="Куриные котлеты" />
+  </DailyMenu>
+  <DailyMenu date="2026-04-10" notes="джльлдь">
+    <Dish name="Винегрет" />
+    <Dish name="Каша овсяная с яблоком" />
+  </DailyMenu>
+</DailyMenus>
